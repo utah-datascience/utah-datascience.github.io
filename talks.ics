@@ -6078,4 +6078,18 @@ TRANSP:OPAQUE
 LOCATION:Meldrum Conference Room (WEB 2760)
 CATEGORIES:health & medicine,machine learning,society & policy
 END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-04-yue-jiang@datascience.utah.edu
+DTSTAMP:20261204T203000Z
+DTSTART;TZID=America/Denver:20261204T133000
+DTEND;TZID=America/Denver:20261204T143000
+SUMMARY:Talk by Yue Jiang - Yue Jiang
+DESCRIPTION:Yue Jiang\n\nhttps://datascience.utah.edu/talks/2026-12-04-yue-
+ jiang/
+URL:https://datascience.utah.edu/talks/2026-12-04-yue-jiang/
+SEQUENCE:0
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+LOCATION:WEB 2250 | https://utah.zoom.us/j/85983626630
+END:VEVENT
 END:VCALENDAR

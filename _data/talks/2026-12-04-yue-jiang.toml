@@ -1,0 +1,32 @@
+# Imported from the seminar Google Calendar -- please review and complete.
+
+[talk]
+title = "TBA"
+date = 2026-12-04
+start_time = "13:30"
+end_time = "14:30"
+series = "Data Science & AI Lecture Series"
+location = "WEB 2250"
+zoom = "https://utah.zoom.us/j/85983626630"
+slides = ""
+recording = ""
+paper = ""
+tags = []
+canceled = false
+abstract = ""
+
+[[speakers]]
+name = "Yue Jiang"
+affiliation = ""
+role = ""
+website = "https://yuejiang-nj.github.io/"
+photo = ""
+email = ""
+bio = ""
+
+[meta]
+source = "google-calendar"
+calendar_uid = "4our3egv1176tc6pibq4h4634o@google.com"
+calendar_last_modified = "2026-11-27T18:30:49Z"
+synced_on = 2026-11-27
+needs_review = true
