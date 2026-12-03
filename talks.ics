@@ -6083,13 +6083,32 @@ UID:2026-12-04-yue-jiang@datascience.utah.edu
 DTSTAMP:20261204T203000Z
 DTSTART;TZID=America/Denver:20261204T133000
 DTEND;TZID=America/Denver:20261204T143000
-SUMMARY:Talk by Yue Jiang - Yue Jiang
-DESCRIPTION:Yue Jiang\n\nhttps://datascience.utah.edu/talks/2026-12-04-yue-
- jiang/
+SUMMARY:Attention is All UI Needs - Yue Jiang
+DESCRIPTION:Yue Jiang\n\nPeople can complete a task and still miss the info
+ rmation that would have changed their decision. As AI makes it easier to g
+ enerate many interfaces for the same task\, how can we tell which designs 
+ will help people notice what matters\, weigh their options\, and act on th
+ eir own priorities? In this talk\, I will begin with how people express th
+ ose priorities through the way they organize information\, and how a gener
+ ated interface can preserve them from one view to the next. But people don
+ ’t always tell an interface what they need. Their search for information
+  offers another way to study attention as it unfolds. Drawing on datasets 
+ of visual search and dashboard use\, I will show how we can model a reader
+ ’s search for an answer in a chart\, from deciding where to look first t
+ o judging when they’ve seen enough. Attention also extends beyond gaze. 
+ Studies of how blind and low-vision people navigate the web reveal how a p
+ age’s structure shapes what someone can discover and which choices they 
+ can pursue. I will explore how we can translate interfaces across modaliti
+ es while preserving that freedom to explore and decide. I will close with 
+ a broader vision for how models of human attention could shape design\, fr
+ om using simulated behavior to improve AI-generated interfaces before depl
+ oyment to adapting how information is presented as people’s perceptual n
+ eeds change.\n\nhttps://datascience.utah.edu/talks/2026-12-04-yue-jiang/
 URL:https://datascience.utah.edu/talks/2026-12-04-yue-jiang/
 SEQUENCE:0
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 LOCATION:WEB 2250 | https://utah.zoom.us/j/85983626630
+CATEGORIES:human-centered computing,visualization
 END:VEVENT
 END:VCALENDAR
